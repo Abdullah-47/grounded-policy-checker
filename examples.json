@@ -1,0 +1,38 @@
+[
+  {
+    "name": "supported",
+    "reference": "Customers can return unused items within 30 days. Refunds are processed within 5 days.",
+    "answer": "Customers may return unused items within 30 days. Refunds are processed within 5 days.",
+    "expected": ["supported", "supported"]
+  },
+  {
+    "name": "unsupported",
+    "reference": "Customers can return unused items within 30 days. Refunds are processed within 5 days.",
+    "answer": "Customers receive free shipping on all orders.",
+    "expected": ["unsupported"]
+  },
+  {
+    "name": "mixed",
+    "reference": "Customers can return unused items within 30 days. Refunds are processed within 5 days.",
+    "answer": "Customers can return unused items within 30 days, and refunds include a loyalty bonus.",
+    "expected": ["supported", "unsupported"]
+  },
+  {
+    "name": "contradictions",
+    "reference": "The return window is 30 days. Customers cannot return opened items.",
+    "answer": "The return window is 60 days. Customers can return opened items.",
+    "expected": ["contradicted", "contradicted"]
+  },
+  {
+    "name": "off_topic",
+    "reference": "Customers can return unused items within 30 days.",
+    "answer": "The moon orbits Earth.",
+    "expected": ["unsupported"]
+  },
+  {
+    "name": "missing_condition",
+    "reference": "Customers can return unused items within 30 days.",
+    "answer": "Customers can return items within 30 days.",
+    "expected": ["unsupported"]
+  }
+]
